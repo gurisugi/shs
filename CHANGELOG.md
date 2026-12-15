@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.12](https://github.com/gurisugi/shs/compare/v0.0.11...v0.0.12) - 2026-12-15
+
+- Bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/gurisugi/shs/pull/63
+
 ## [v0.0.11](https://github.com/gurisugi/shs/compare/v0.0.10...v0.0.11) - 2026-11-24
 
 - Translate comments from Japanese to English by @gurisugi in https://github.com/gurisugi/shs/pull/26
