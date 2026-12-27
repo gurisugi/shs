@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.12](https://github.com/gurisugi/shs/compare/v0.0.11...v0.0.12) - 2026-12-27
+
+- Bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/gurisugi/shs/pull/63
+- Bump Songmu/tagpr from 1.22.0 to 1.22.1 by @dependabot[bot] in https://github.com/gurisugi/shs/pull/67
+- Bump actions/create-github-app-token from 3.3.0 to 3.5.0 by @dependabot[bot] in https://github.com/gurisugi/shs/pull/66
+
 ## [v0.0.11](https://github.com/gurisugi/shs/compare/v0.0.10...v0.0.11) - 2026-11-24
 
 - Translate comments from Japanese to English by @gurisugi in https://github.com/gurisugi/shs/pull/26
